@@ -4,7 +4,15 @@ Software engineer in Pune, India, focused on C# and .NET backend development. I 
 
 ## Professional experience
 
-At EvolveWare, I work on enterprise application modernization and healthcare ERP. My work includes building API integrations, developing parsers for legacy languages, and optimizing dependency analysis for large codebases. I helped reduce a dependency processing run from more than 36 hours to about 40 minutes.
+**Software Engineer at EvolveWare**
+
+### Intellisys | Legacy Application Modernization
+
+Implemented C# lexer and parser logic for COBOL and RPG, improved dependency analysis through parallel processing, and optimized SQL Server persistence for large codebases.
+
+### Healthcare ERP | Full Stack .NET Development
+
+Built an Angular work-order search screen and its ASP.NET Core backend. Developed an integration that exports pending work orders, tracks them in a queue, and applies validated insurance updates only while the order is still pending.
 
 ## Technical focus
 
