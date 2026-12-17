@@ -15,7 +15,8 @@ At EvolveWare, I work on enterprise application modernization and healthcare ERP
 
 ## Portfolio
 
-[Enterprise Management API](https://github.com/rutiksuryawanshi/enterprise-management-api) is an independent .NET 10 portfolio preview. It demonstrates a layered ASP.NET Core API, synthetic work-item data, EF Core migrations, and automated HTTP checks. The linked repository contains the complete source ZIP. Live SQL Server verification remains pending.
+- [Enterprise Management API](https://github.com/rutiksuryawanshi/enterprise-management-api): .NET 10 work-item API with JWT role policies, EF Core migrations, and passing in-memory and live SQL Server checks.
+- [WPF System Monitoring Dashboard](https://github.com/rutiksuryawanshi/wpf-system-monitor): Windows desktop app with live CPU and memory trends, MVVM bindings, and passing Windows smoke checks.
 
 ## Currently learning
 
